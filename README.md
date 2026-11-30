@@ -52,6 +52,6 @@ gcc analyzer.c -o analyzer
 
 | Test Case | Input | Expected Output | Actual Output |
 | :--- | :--- | :--- | :--- |
-| **1. Standard Sentence** | `C programming is fun` | Chars (no spaces): 17, Words: 4, Vowels: 5, Consonants: 12, Longest: `programming`, Palindrome: No | Matches Expected |
-| **2. Sentence Palindrome** | `Never odd or even` | Chars (no spaces): 14, Words: 4, Vowels: 6, Consonants: 8, Longest: `Never`, Palindrome: Yes | Matches Expected |
-| **3. Empty / Spaces Only** | `     ` | Chars (no spaces): 0, Words: 0, Vowels: 0, Consonants: 0, Longest: `None`, Palindrome: Empty input | Matches Expected |
+| **1. Standard Sentence** | `C programming is fun` | Chars (no spaces): 17, Chars (with spaces): 20, Words: 4, Vowels: 5, Consonants: 12, Longest word: `programming`, Palindrome: No | Matches Expected |
+| **2. Sentence Palindrome** | `Never odd or even` | Chars (no spaces): 14, Chars (with spaces): 17, Words: 4, Vowels: 6, Consonants: 8, Longest word: `Never`, Palindrome: Yes | Matches Expected |
+| **3. Empty / Spaces Only** | `        ` | Chars (no spaces): 0, Chars (with spaces): 8, Words: 0, Vowels: 0, Consonants: 0, Longest word: `None`, Palindrome: Empty input | Matches Expected |
